@@ -1,0 +1,2 @@
+No number of the study was computed. The chain has never run on real filings or FR Y-9C files (both refused the script on 2026-12-29).
+Target for whoever runs it on the real files: Table 6, Panel B, column 1, ATT on ROE -4.282 (SE 0.887), 10 treated and 36 control banks (test/targets.tsv).

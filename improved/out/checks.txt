@@ -1,0 +1,52 @@
+MADE-UP DATA (test/make_fake.py, seed 7: 420 holding companies, 300 SEC filers). These checks test the code; no number here is a result of the study.
+PASS	the chain runs on the made-up files	0	0
+PASS	edge: window: filings outside 2018Q1 to 2025Q4 left out	['2018Q1']	['2018Q1']
+PASS	edge: window: the bank with only out-of-window mentions has none	0	0
+PASS	edge: link moves inside the window: each filing to the RSSD id of its quarter	[(1, '2022Q4'), (2, '2023Q1')]	[(1, '2022Q4'), (2, '2023Q1')]
+PASS	edge: y9c_outside_link = kept: FR Y-9C quarters kept	5	5
+PASS	edge: y9c_outside_link = dropped: FR Y-9C quarters kept	4	4
+PASS	keyword terms read from Section 4.2	20	20
+PASS	trap words are not counted	0	0
+PASS	disguised terms are counted	4	4
+PASS	filers with an eligible SIC code	276	276
+PASS	filers linked to an RSSD id	266	266
+PASS	winsorization bounds, pooled 1st and 99th percentiles	1.038904 19.668236	1.038904 19.668236
+PASS	banks with at least four complete quarters	249	249
+PASS	adopters	112	112
+PASS	controls	137	137
+PASS	treated banks are the true 2023 first adopters	5	5
+PASS	first quarter of each treated bank	same	same
+PASS	control banks never mention a term	57	57
+PASS	sample bank-quarters are the true ones	0	0
+PASS	ROE of each bank-quarter against the drawn value	0.00e+00	< 1e-9
+PASS	T0 is 2023Q1 (column 20 of 2018Q1 to 2025Q4)	20	20
+PASS	our ATT against R synthdid on the same matrix	-1.76281208	-1.76281208
+PASS	our unit weights against R synthdid	4.96e-13	< 5e-6
+PASS	end to end: our ATT against R synthdid on the true panel and groups	-1.76281208	-1.76281208
+PASS	bootstrap SE (400 draws) against R synthdid (400 draws), within 20 percent	0.7573	0.7307
+PASS	as printed: eq. 18 objective at our weights within 1 percent of a general solver's minimum	4.976571	4.972582
+PASS	staggered ATT against R synthdid by cohort, weighted	-2.25187422	-2.25187422
+PASS	planted effect recovered on a large matrix (within 0.3; plain DiD shown beside)	-2.3888 (DiD -0.7394)	-2.5
+
+PLANTED ERRORS
+CAUGHT	wrong adoption date: quarter from the date filed	5 failing: adopters; controls; treated banks are the true 2023 first adopters; first quarter of each treated bank
+CAUGHT	a control bank that adopted: mentions in a 10-K not counted	4 failing: adopters; controls; treated banks are the true 2023 first adopters; end to end: our ATT against R synthdid on the true panel and groups
+CAUGHT	a control bank that adopted: status from sample quarters only	2 failing: adopters; controls
+CAUGHT	wrong filter: substring matching of terms	1 failing: the chain runs on the made-up files
+CAUGHT	wrong filter: SIC codes not checked	7 failing: filers with an eligible SIC code; filers linked to an RSSD id; winsorization bounds, pooled 1st and 99th percentiles; banks with at least four complete quarters
+CAUGHT	wrong filter: amendments counted	6 failing: adopters; controls; treated banks are the true 2023 first adopters; first quarter of each treated bank
+CAUGHT	wrong filter: at least three quarters	5 failing: banks with at least four complete quarters; adopters; controls; sample bank-quarters are the true ones
+CAUGHT	quarters misaligned by one in the FR Y-9C merge	1 failing: the chain runs on the made-up files
+CAUGHT	wrong aggregation: year-to-date net income not differenced	6 failing: winsorization bounds, pooled 1st and 99th percentiles; banks with at least four complete quarters; adopters; sample bank-quarters are the true ones
+CAUGHT	wrong aggregation: winsorization within each bank	1 failing: end to end: our ATT against R synthdid on the true panel and groups
+CAUGHT	wrong merge: link used outside its dates	1 failing: edge tests run
+CAUGHT	wrong unit weight: no intercept in the unit weights	3 failing: our ATT against R synthdid on the same matrix; our unit weights against R synthdid; end to end: our ATT against R synthdid on the true panel and groups
+CAUGHT	wrong unit weight: equal weights on all controls	2 failing: our ATT against R synthdid on the same matrix; end to end: our ATT against R synthdid on the true panel and groups
+CAUGHT	wrong unit weight: a treated bank in the donor pool	3 failing: treated banks are the true 2023 first adopters; control banks never mention a term; end to end: our ATT against R synthdid on the true panel and groups
+CAUGHT	wrong regularization: zeta with power 1/2	3 failing: our ATT against R synthdid on the same matrix; our unit weights against R synthdid; end to end: our ATT against R synthdid on the true panel and groups
+CAUGHT	wrong treated group: first mention in 2023 or later	2 failing: treated banks are the true 2023 first adopters; end to end: our ATT against R synthdid on the true panel and groups
+CAUGHT	wrong time window: T0 one quarter late	2 failing: T0 is 2023Q1 (column 20 of 2018Q1 to 2025Q4); end to end: our ATT against R synthdid on the true panel and groups
+CAUGHT	wrong filter: line-end hyphens of the paper's text kept in the terms	5 failing: keyword terms read from Section 4.2; disguised terms are counted; treated banks are the true 2023 first adopters; first quarter of each treated bank
+CAUGHT	wrong filter: total assets not required among the key variables	7 failing: banks with at least four complete quarters; controls; treated banks are the true 2023 first adopters; control banks never mention a term
+CAUGHT	wrong filter: filings outside the window kept	2 failing: edge: window: filings outside 2018Q1 to 2025Q4 left out; edge: window: the bank with only out-of-window mentions has none
+CAUGHT	wrong merge key: link looked up one year before the quarter's end	1 failing: edge: link moves inside the window: each filing to the RSSD id of its quarter

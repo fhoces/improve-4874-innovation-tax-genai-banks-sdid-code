@@ -1,0 +1,22 @@
+choice	value	place
+keyword_section_start	"""Our keyword dictionary"""	Section 4.2, first paragraph
+keyword_section_end	"""For each filing"""	Section 4.2
+match_mode	"""word_plural"""	eq. 22, Count(k, Filing), not defined further
+forms	"[""10-Q"", ""10-K""]"	Section 4.1 names both; Table 2 and the abstract name 10-Q
+text_scope	"""main_document"""	Section 4.1, 'complete text of 10-Q ... and 10-K reports'
+filing_quarter	"""period_of_report"""	Section 4.2, 'quarter t's filing'
+sic_set	"[""6020"", ""6022"", ""6029"", ""6035"", ""6036"", ""6141"", ""6159"", ""6712""]"	Section 4.1
+window	"[""2018Q1"", ""2025Q4""]"	Section 4.1
+net_income_basis	"""quarterly_annualized"""	eq. 25 (quarterly ratio); Table 3 means at annual rates
+y9c_columns	"{""rssd"": ""RSSD9001"", ""date"": ""RSSD9999"", ""assets"": ""BHCK2170"", ""equity"": ""BHCK3210"", ""net_income_ytd"": ""BHCK4340""}"	Section 4.1 and Table 2 (FR Y-9C); item numbers are ours
+y9c_delimiter	"""^"""	FFIEC NIC bulk file format
+y9c_outside_link	"""kept"""	not stated (Section 4.1, link file); added at the second check: FR Y-9C quarters of a linked holding company that fall outside its link dates are kept (the holding company is the unit) or dropped
+winsorize	[1, 99]	Section 4.3 and Table 3 note
+min_quarters	4	Section 4.5
+treated_rule	"""first_in_2023"""	Table 6 note; eq. 16; Section 3.6.1
+balanced	true	not stated; synthetic DiD needs a balanced panel; may be part of the unexplained cut to 36 controls
+timing	"""common"""	eq. 18 (T0 = 2023Q1); Section 3.6.4 (staggered)
+estimator	"""synthdid"""	eqs. 18 to 20; Arkhangelsky et al. (2021); zeta not printed
+bootstrap_reps	200	Section 3.6.5
+bootstrap_seed	20230101	ours
+outcome	"""roe"""	Table 6 Panel B (ROE) is the main output; Panel A is ROA

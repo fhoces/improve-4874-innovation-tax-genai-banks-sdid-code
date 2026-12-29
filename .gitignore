@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/paper/
+improved/inputs/edgar/
+improved/inputs/y9c/
+improved/inputs/link.tsv
+improved/test/fake*/
+improved/test/work*/
+improved/test/plantwork/

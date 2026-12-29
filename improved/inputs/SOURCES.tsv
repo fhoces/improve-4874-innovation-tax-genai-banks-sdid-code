@@ -1,0 +1,6 @@
+file	public address	date	sha256
+paper text (arXiv version 1, a plain-text copy, not included here; the hash is of the census project's copy; the code reads the keyword dictionary of Section 4.2 from it)	https://arxiv.org/abs/2602.02607v1	2026-02-02	d33fb16c11da3e200c884c814e67d89fbc90e66cdeab535543545921ae65e656
+paper PDF (same version)	https://arxiv.org/pdf/2602.02607v1	2026-02-02	910cef7fbfef23ae8dd8145d22fb3ced9b1e3886c82a16edba4a164df0419dbd
+SEC EDGAR 10-Q and 10-K full submission files, SIC 6020 6022 6029 6035 6036 6141 6159 6712, 2018-2026	https://www.sec.gov/Archives/edgar/ (full-text search efts.sec.gov refused the script: 403)	not obtained	none
+FR Y-9C bulk files BHCFyyyymmdd, 2018Q1-2025Q4	https://www.ffiec.gov/npw/FinancialReport/FinancialDataDownload (refused the script: 403 Cloudflare)	not obtained	none
+CIK to RSSD table	built by the user; NY Fed CRSP-FRB link https://www.newyorkfed.org/research/banking_research/crsp-frb gives PERMCO to RSSD; CRSP PERMCO to CIK is licensed	not obtained	none

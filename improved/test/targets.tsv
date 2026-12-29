@@ -1,0 +1,9 @@
+target	value	se	place
+ATT on ROE, full sample	-4.282	0.887	Table 6, Panel B, column 1 (page 30); abstract
+ATT on ROA, full sample	-0.456	0.177	Table 6, Panel A, column 1
+treated banks	10		Table 6
+control banks	36		Table 6
+banks in the sample	126		Section 4.5
+adopters	41		Section 4.5
+controls	85		Section 4.5
+holding companies	809		Section 4.5
