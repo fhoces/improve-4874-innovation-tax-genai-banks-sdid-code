@@ -5,8 +5,8 @@
 | Study | The Innovation Tax: Generative AI Adoption, Productivity Paradox, and Systemic Risk in the U.S. Banking Sector |
 | Authors | Tatsuru Kikuchi, 2026 |
 | Version used | arXiv 2602.02607, version 1 (2 February 2026, the only version), https://arxiv.org/abs/2602.02607v1 |
-| Census score before | 3 of 7: method described in detail (public filings of banks with the SEC and the Federal Reserve, a keyword rule for adoption, a synthetic difference-in-differences estimator); no code or data published |
-| Census score after | 4 of 7: code of ours from the public filings and bank financials to the main estimate, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail (public filings of banks with the SEC and the Federal Reserve, a keyword rule for adoption, a synthetic difference-in-differences estimator); no code or data published |
+| Census score after | 3 of 6: code of ours from the public filings and bank financials to the main estimate, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 8.61 dollars at API list prices: 4.69 for the searches, the code and its checks and 3.92 for the second check and this repository |
